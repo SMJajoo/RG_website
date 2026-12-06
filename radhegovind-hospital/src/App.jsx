@@ -213,6 +213,27 @@ export default function RadheGovindHospitalWebsite() {
     },
   ];
 
+  const healthArticles = [
+    {
+      title: 'Diabetes Treatment in Nanded',
+      icon: '💉',
+      desc: 'A practical guide to living well with diabetes: sugar checks, food, exercise and medicines.',
+      href: '/blog/diabetes-treatment-nanded/',
+    },
+    {
+      title: 'High Blood Pressure Treatment in Nanded',
+      icon: '🩺',
+      desc: 'Symptoms, causes and daily care to keep your blood pressure under control.',
+      href: '/blog/high-blood-pressure-treatment-nanded/',
+    },
+    {
+      title: 'Thyroid Problems in Nanded',
+      icon: '🧬',
+      desc: 'Symptoms, tests and treatment for thyroid problems, explained simply.',
+      href: '/blog/thyroid-treatment-nanded/',
+    },
+  ];
+
   // eslint-disable-next-line no-unused-vars -- kept for the testimonials section, currently hidden
   const testimonials = [
     {
@@ -300,6 +321,7 @@ export default function RadheGovindHospitalWebsite() {
             <a href="#home" className="hover:text-teal-600 transition">Home</a>
             <a href="#about" className="hover:text-teal-600 transition">About</a>
             <a href="#services" className="hover:text-teal-600 transition">Services</a>
+            <a href="#articles" className="hover:text-teal-600 transition">Articles</a>
             <a href="#appointment" className="hover:text-teal-600 transition">Appointment</a>
             <a href="#contact" className="hover:text-teal-600 transition">Contact</a>
           </nav>
@@ -496,6 +518,40 @@ export default function RadheGovindHospitalWebsite() {
                   {expandedService === index ? 'Show Less ↑' : 'Learn More →'}
                 </button>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Health Articles */}
+      <section id="articles" className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <div className="inline-block bg-teal-50 px-4 py-2 rounded-full shadow-sm text-teal-700 text-sm font-medium mb-4">
+              Health Articles
+            </div>
+            <h3 className="text-4xl font-bold text-slate-800">
+              Simple Guides to Common Health Problems
+            </h3>
+            <p className="mt-5 text-lg text-slate-600">
+              Read about symptoms, causes and daily care from our general medicine team.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {healthArticles.map((article) => (
+              <a
+                key={article.href}
+                href={article.href}
+                className="block bg-white rounded-3xl p-7 shadow-sm hover:shadow-2xl transition-all duration-300 border border-slate-100 hover:-translate-y-2"
+              >
+                <div className="w-16 h-16 rounded-2xl bg-teal-50 flex items-center justify-center text-3xl mb-6">
+                  {article.icon}
+                </div>
+                <h4 className="text-xl font-semibold text-slate-800 mb-3">{article.title}</h4>
+                <p className="text-slate-600 leading-relaxed text-base">{article.desc}</p>
+                <span className="mt-6 inline-block text-teal-700 font-semibold">Read article →</span>
+              </a>
             ))}
           </div>
         </div>

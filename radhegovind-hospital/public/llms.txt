@@ -1,0 +1,28 @@
+# Radhegovind Hospital
+
+> Radhegovind Hospital is a family-run hospital in Nanded, Maharashtra, India, serving patients since 1992 with compassionate, affordable, patient-centered care. Led by Dr. Govind Bhattad.
+
+## Contact
+
+- Website: https://www.radhegovindhospital.com/
+- Phone: +91 95799 12389
+- Address: Radhegovind Hospital, Shivajinagar, Nanded, Maharashtra 431602, India
+- Clinic timings: Monday to Saturday, 9:00 AM to 8:00 PM
+- Online appointment booking: https://www.radhegovindhospital.com/#appointment
+
+## Conditions treated
+
+Heart disease, high blood pressure, diabetes, thyroid disorders, memory loss, obesity, paralysis, asthma, anemia, alcohol de-addiction, insomnia, fever and general illness.
+
+## Equipment and diagnostics
+
+Cardiac monitoring (ECG), blood pressure monitoring, diabetes management equipment, respiratory care (spirometry).
+
+## Site sections
+
+- [Home](https://www.radhegovindhospital.com/#home)
+- [About our doctor and team](https://www.radhegovindhospital.com/#about)
+- [Services](https://www.radhegovindhospital.com/#services)
+- [Patient testimonials](https://www.radhegovindhospital.com/#testimonials)
+- [Book an appointment](https://www.radhegovindhospital.com/#appointment)
+- [Contact](https://www.radhegovindhospital.com/#contact)
